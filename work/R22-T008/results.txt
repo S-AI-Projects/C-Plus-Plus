@@ -1,0 +1,15 @@
+command(build): g++ -std=c++17 -Wall -Wextra -Wno-register -Werror=vla /Users/adityadubey/C-Plus-Plus/work/R22-T008/test_minheap.cpp -o /Users/adityadubey/C-Plus-Plus/work/R22-T008/test_minheap.bin
+command(run): /Users/adityadubey/C-Plus-Plus/work/R22-T008/test_minheap.bin
+build exit: 0
+run exit: 0
+
+=== R22-T008 MinHeap failure-behavior checks (binaryheap.cpp) ===
+(INT_MAX sentinel value = 2147483647)
+PASS | empty extractMin -> sentinel           | actual=2147483647 expected=2147483647 | binaryheap.cpp:86 heap_size<=0; :87 return INT_MAX
+PASS | single-element extractMin              | actual=42 expected=42 | binaryheap.cpp:88 heap_size==1; :90 return harr[0]
+PASS | getMin after failure                   | actual=5 expected=5 | binaryheap.cpp:43 getMin harr[0]; state valid post-failure
+PASS | successful call after failure          | actual=5 expected=5 | binaryheap.cpp:88 heap_size==1 path after recovery
+PASS | empty again -> sentinel                | actual=2147483647 expected=2147483647 | binaryheap.cpp:86 heap_size<=0; :87 return INT_MAX
+PASS | ordinary extractMin (min)              | actual=2 expected=2 | binaryheap.cpp:85 extractMin; min of {3,2,15,5,4,45}=2
+PASS | ordinary getMin (next min)             | actual=3 expected=3 | binaryheap.cpp:43 getMin; next min = 3
+=== 7 checks, 0 failure(s) ===
