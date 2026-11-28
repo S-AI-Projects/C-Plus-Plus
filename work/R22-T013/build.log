@@ -1,0 +1,15 @@
+command: g++ -std=c++17 -Wall -Wextra -Wno-register -Werror=vla /Users/adityadubey/C-Plus-Plus/work/R22-T013/test_quadratic.cpp -o /Users/adityadubey/C-Plus-Plus/work/R22-T013/test_quadratic.bin
+exit: 0
+/Users/adityadubey/C-Plus-Plus/work/R22-T013/test_quadratic.cpp:70:79: warning: format specifies type 'double' but the argument has type 'long double' [-Wformat]
+   70 |     std::printf("%s | %-30s | a=%g b=%g c=%g\n", ok ? "PASS" : "FAIL", label, a, b, c);
+      |                                 ~~                                            ^
+      |                                 %Lg
+/Users/adityadubey/C-Plus-Plus/work/R22-T013/test_quadratic.cpp:70:82: warning: format specifies type 'double' but the argument has type 'long double' [-Wformat]
+   70 |     std::printf("%s | %-30s | a=%g b=%g c=%g\n", ok ? "PASS" : "FAIL", label, a, b, c);
+      |                                      ~~                                          ^
+      |                                      %Lg
+/Users/adityadubey/C-Plus-Plus/work/R22-T013/test_quadratic.cpp:70:85: warning: format specifies type 'double' but the argument has type 'long double' [-Wformat]
+   70 |     std::printf("%s | %-30s | a=%g b=%g c=%g\n", ok ? "PASS" : "FAIL", label, a, b, c);
+      |                                           ~~                                        ^
+      |                                           %Lg
+3 warnings generated.

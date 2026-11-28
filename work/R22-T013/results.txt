@@ -1,0 +1,35 @@
+command(build): g++ -std=c++17 -Wall -Wextra -Wno-register -Werror=vla /Users/adityadubey/C-Plus-Plus/work/R22-T013/test_quadratic.cpp -o /Users/adityadubey/C-Plus-Plus/work/R22-T013/test_quadratic.bin
+command(run): /Users/adityadubey/C-Plus-Plus/work/R22-T013/test_quadratic.bin
+build exit: 0
+run exit: 0
+
+=== R22-T013 quadraticEquation cross-check ===
+PASS | anchor assert(input==exp)      | a=1 b=-2 c=1
+PASS | derived neighbor (1,4,4)       | a=1 b=4 c=4
+PASS | oracle cross-check             | a=1 b=5 c=1
+PASS | oracle cross-check             | a=1 b=1 c=1
+PASS | oracle cross-check             | a=1 b=0 c=1
+PASS | oracle cross-check             | a=1 b=2 c=1
+PASS | oracle cross-check             | a=1 b=-4 c=4
+PASS | oracle cross-check             | a=1 b=3 c=2
+PASS | oracle cross-check             | a=1 b=-3 c=2
+PASS | oracle cross-check             | a=1 b=0 c=-4
+PASS | oracle cross-check             | a=1 b=0 c=4
+PASS | oracle cross-check             | a=2 b=4 c=2
+PASS | oracle cross-check             | a=2 b=-4 c=2
+PASS | oracle cross-check             | a=2 b=3 c=-2
+PASS | oracle cross-check             | a=1 b=-1 c=-1
+PASS | oracle cross-check             | a=1 b=2 c=5
+PASS | oracle cross-check             | a=3 b=6 c=3
+PASS | oracle cross-check             | a=1 b=-6 c=11
+PASS | oracle cross-check             | a=1 b=6 c=11
+PASS | oracle cross-check             | a=1 b=-5 c=6
+PASS | oracle cross-check             | a=1 b=7 c=12
+PASS | oracle cross-check             | a=-1 b=2 c=-1
+PASS | oracle cross-check             | a=-1 b=0 c=1
+PASS | oracle cross-check             | a=2 b=1 c=3
+PASS | oracle cross-check             | a=1 b=-2 c=0
+PASS | oracle cross-check             | a=1 b=8 c=16
+PASS | boundary a==0 throws           | a=0 -> std::invalid_argument
+PASS | determinism                    | repeated run identical
+=== 28 checks, 0 failure(s) ===
