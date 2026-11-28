@@ -1,0 +1,2 @@
+command: g++ -std=c++17 -Wall -Wextra -Wno-register -Werror=vla /Users/adityadubey/C-Plus-Plus/work/R22-T012/test_h.cpp -o /Users/adityadubey/C-Plus-Plus/work/R22-T012/test_h.bin
+exit: 0
