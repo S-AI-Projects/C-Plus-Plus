@@ -1,0 +1,12 @@
+command(build): g++ -std=c++17 -Wall -Wextra -Wno-register -Werror=vla /Users/adityadubey/C-Plus-Plus/work/R22-T012/test_h.cpp -o /Users/adityadubey/C-Plus-Plus/work/R22-T012/test_h.bin
+command(run): /Users/adityadubey/C-Plus-Plus/work/R22-T012/test_h.bin
+build exit: 0
+run exit: 0
+
+=== R22-T012 h() boundary checks (search/hash_search.cpp) ===
+PASS | valid interior (ordinary)          | h(7) expected=2 actual=2 | hash_search.cpp:45 key%HASHMAX; :22 HASHMAX=5
+PASS | valid boundary: smallest valid     | h(0) expected=0 actual=0 | hash_search.cpp:45 key%HASHMAX; :35 index 0 valid
+PASS | valid boundary: upper index        | h(4) expected=4 actual=4 | hash_search.cpp:45 key%HASHMAX; :35 index HASHMAX-1=4
+PASS | valid boundary: wrap multiple      | h(5) expected=0 actual=0 | hash_search.cpp:45 key%HASHMAX; :22 HASHMAX=5
+PASS | unsupported: negative index        | h(-1) expected=-1 actual=-1 | hash_search.cpp:45 h(-1)=-1; :35 hashtab[-1] OOB (undef)
+=== 5 checks, 0 failure(s) ===
