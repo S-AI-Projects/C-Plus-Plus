@@ -1,0 +1,2 @@
+command: g++ -std=c++17 -Wall -Wextra -Wno-register -Werror=vla /Users/adityadubey/C-Plus-Plus/work/R22-T008/test_minheap.cpp -o /Users/adityadubey/C-Plus-Plus/work/R22-T008/test_minheap.bin
+exit: 0
