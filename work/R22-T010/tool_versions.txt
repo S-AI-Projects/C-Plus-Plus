@@ -1,0 +1,4 @@
+platform: macOS-27.2.1-arm64-arm-64bit
+python: 3.12.9 (main, Nov 28 2026, 20:20:46) [Clang 23.1.6 ]
+g++: Apple clang version 21.0.0 (clang-2100.4.1.1)
+cmake: cmake version 4.5.1
