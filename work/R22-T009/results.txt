@@ -1,0 +1,54 @@
+command(build): g++ -std=c++17 -Wall -Wextra -Wno-register -Werror=vla /Users/adityadubey/C-Plus-Plus/work/R22-T009/test_lcs.cpp -o /Users/adityadubey/C-Plus-Plus/work/R22-T009/test_lcs.bin
+command(run): /Users/adityadubey/C-Plus-Plus/work/R22-T009/test_lcs.bin
+build exit: 0
+run exit: 0
+
+=== R22-T009 longest_common_string_length checks ===
+PASS | anchor LCS(a,b)                          | actual=0 expected=0 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=0 expected=0 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=0 expected=0 | reversed inputs (source test_..._reversed_inputs)
+PASS | anchor LCS(a,b)                          | actual=2 expected=2 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=2 expected=2 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=2 expected=2 | reversed inputs (source test_..._reversed_inputs)
+PASS | anchor LCS(a,b)                          | actual=1 expected=1 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=1 expected=1 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=1 expected=1 | reversed inputs (source test_..._reversed_inputs)
+PASS | anchor LCS(a,b)                          | actual=0 expected=0 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=0 expected=0 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=0 expected=0 | reversed inputs (source test_..._reversed_inputs)
+PASS | anchor LCS(a,b)                          | actual=3 expected=3 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=3 expected=3 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=3 expected=3 | reversed inputs (source test_..._reversed_inputs)
+PASS | anchor LCS(a,b)                          | actual=3 expected=3 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=3 expected=3 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=3 expected=3 | reversed inputs (source test_..._reversed_inputs)
+PASS | anchor LCS(a,b)                          | actual=3 expected=3 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=3 expected=3 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=3 expected=3 | reversed inputs (source test_..._reversed_inputs)
+PASS | anchor LCS(a,b)                          | actual=6 expected=6 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=6 expected=6 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=6 expected=6 | reversed inputs (source test_..._reversed_inputs)
+PASS | anchor LCS(a,b)                          | actual=3 expected=3 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=3 expected=3 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=3 expected=3 | reversed inputs (source test_..._reversed_inputs)
+PASS | anchor LCS(a,b)                          | actual=3 expected=3 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=3 expected=3 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=3 expected=3 | reversed inputs (source test_..._reversed_inputs)
+PASS | anchor LCS(a,b)                          | actual=3 expected=3 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=3 expected=3 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=3 expected=3 | reversed inputs (source test_..._reversed_inputs)
+PASS | anchor LCS(a,b)                          | actual=3 expected=3 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=3 expected=3 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=3 expected=3 | reversed inputs (source test_..._reversed_inputs)
+PASS | anchor LCS(a,b)                          | actual=3 expected=3 | longest_common_string.cpp:28
+PASS | anchor LCS(b,a) symmetric                | actual=3 expected=3 | symmetry (source test_..._is_symmetric)
+PASS | anchor LCS(reverse a,rev b)              | actual=3 expected=3 | reversed inputs (source test_..._reversed_inputs)
+PASS | derived neighbor (abcde,abce)            | actual=4 expected=4 | hand: LCS(abcde,abce)=abce=4; :28
+
+-- scaling (n = |a| = |b|; work = (n+1)^2 DP cells) --
+n      cells        median_ms      range_ms         correct        reps    
+200    40401        1.5670         1.487708..1.593625 PASS     5       
+400    160801       3.8397         3.359792..6.383250 PASS     5       
+800    641601       10.8337        10.467125..11.564000 PASS     5       
+
+=== 43 checks, 0 failure(s) ===

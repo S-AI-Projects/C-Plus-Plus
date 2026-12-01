@@ -1,0 +1,50 @@
+command: g++ -std=c++17 -Wall -Wextra -Wno-register -Werror=vla -DPLL_SOURCE="../../search/sublist_search.cpp" /Users/adityadubey/C-Plus-Plus/work/R22-T010/test_pll.cpp -o /Users/adityadubey/C-Plus-Plus/work/R22-T010/test_pll_orig.bin
+exit: 0
+
+
+run original: exit 0
+=== R22-T010 printLinkedList checks ===
+PASS | nodes A,B,C have distinct addresses            | A!=B && B!=C && A!=C
+PASS | nodes A,B,C have distinct data                 | 10,20,30 distinct
+PASS | VALUES: printed sequence == ->10->20->30       | actual=[->10->20->30
+] expected=[->10->20->30
+]
+PASS | VALUES: each of 10,20,30 appears exactly once  | counts 10=1 20=1 30=1
+PASS | LINKS: caller head pointer still points to A   | head==A
+PASS | LINKS: A->next == B                            | A->next==B
+PASS | LINKS: B->next == C                            | B->next==C
+PASS | LINKS: C->next == nullptr (terminator intact)  | C->next==nullptr
+PASS | LINKS: nodes remain distinct after call        | A!=B && B!=C && A!=C
+PASS | SINGLE: one-node list prints ->7               | actual=[->7
+] expected=[->7
+]
+PASS | SINGLE: one-node list unchanged after call     | S->next==nullptr && S->data==7
+
+=== 11 checks, 0 failure(s) ===
+
+
+command: g++ -std=c++17 -Wall -Wextra -Wno-register -Werror=vla -DPLL_SOURCE="/Users/adityadubey/C-Plus-Plus/work/R22-T010/mutant_sublist_search.cpp" /Users/adityadubey/C-Plus-Plus/work/R22-T010/test_pll.cpp -o /Users/adityadubey/C-Plus-Plus/work/R22-T010/test_pll_mut.bin
+exit: 0
+
+
+run mutant: exit 1
+=== R22-T010 printLinkedList checks ===
+PASS | nodes A,B,C have distinct addresses            | A!=B && B!=C && A!=C
+PASS | nodes A,B,C have distinct data                 | 10,20,30 distinct
+FAIL | VALUES: printed sequence == ->10->20->30       | actual=[->10->20
+] expected=[->10->20->30
+]
+FAIL | VALUES: each of 10,20,30 appears exactly once  | counts 10=1 20=1 30=0
+PASS | LINKS: caller head pointer still points to A   | head==A
+PASS | LINKS: A->next == B                            | A->next==B
+PASS | LINKS: B->next == C                            | B->next==C
+PASS | LINKS: C->next == nullptr (terminator intact)  | C->next==nullptr
+PASS | LINKS: nodes remain distinct after call        | A!=B && B!=C && A!=C
+FAIL | SINGLE: one-node list prints ->7               | actual=[
+] expected=[->7
+]
+PASS | SINGLE: one-node list unchanged after call     | S->next==nullptr && S->data==7
+
+=== 11 checks, 3 failure(s) ===
+
+
